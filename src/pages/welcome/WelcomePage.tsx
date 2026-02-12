@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import "./WelcomePage.css";
 import { Animator, ScrollContainer, ScrollPage } from 'react-scroll-motion';
 import { batch } from 'react-scroll-motion';

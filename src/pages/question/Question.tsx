@@ -5,7 +5,6 @@ import { Animator, ScrollContainer, ScrollPage } from 'react-scroll-motion';
 import { batch } from 'react-scroll-motion';
 import { Fade, MoveOut, MoveIn, Sticky } from 'react-scroll-motion';
 import { useNavigate } from 'react-router-dom';
-import image1 from '../../assets/image1.gif';
 import image2 from '../../assets/image2.gif';
 import image3 from '../../assets/image3.gif';
 import image4 from '../../assets/image4.gif';
@@ -19,7 +18,6 @@ interface nameProps {
 export const Question: React.FC<nameProps> = ({ name, setName }) => {
   const navigate = useNavigate();
   const [noButtonSize, setNoButtonSize] = useState(1);
-  const [yesButtonPosition, setYesButtonPosition] = useState({ x: 0, y: 0 });
   const [noButtonPosition, setNoButtonPosition] = useState({ x: 0, y: 0 });
 
   name = name.toUpperCase();
@@ -59,18 +57,18 @@ export const Question: React.FC<nameProps> = ({ name, setName }) => {
     >
       <div className='question-container'>
         {/* Floating Images */}
-        <img className="image1-down" src={image5} />
-        <img className="image2-down" src={image2} />
-        <img className="image3-down" src={image3} />
-        <img className="image4-down" src={image4} />
-        <img className="image5-down" src={image5} />
-        <img className="image6-down" src={image2} />
-        <img className="image1" src={image5} />
-        <img className="image2" src={image2} />
-        <img className="image3" src={image3} />
-        <img className="image4" src={image4} />
-        <img className="image5" src={image5} />
-        <img className="image6" src={image2} />
+        <img className="image1-down" src={image5} alt="" />
+        <img className="image2-down" src={image2} alt="" />
+        <img className="image3-down" src={image3} alt="" />
+        <img className="image4-down" src={image4} alt="" />
+        <img className="image5-down" src={image5} alt="" />
+        <img className="image6-down" src={image2} alt="" />
+        <img className="image1" src={image5} alt="" />
+        <img className="image2" src={image2} alt="" />
+        <img className="image3" src={image3} alt="" />
+        <img className="image4" src={image4} alt="" />
+        <img className="image5" src={image5} alt="" />
+        <img className="image6" src={image2} alt="" />
 
         <ScrollContainer>
           <ScrollPage>
