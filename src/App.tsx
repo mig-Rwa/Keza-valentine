@@ -7,6 +7,7 @@ import { Question } from './pages/question/Question';
 import { useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import './App.css';
+import musicFile from './assets/music.mp3';
 
 export const App: React.FC = () => {
 
@@ -18,14 +19,14 @@ export const App: React.FC = () => {
     if (audio) {
       if (isPlaying) {
         audio.pause();
-        const newAudio = new Audio('https://audio.jukehost.co.uk/Zru1RJVZabt5ts0ZN0he5kNSCy8vyTOh');
+        const newAudio = new Audio(musicFile);
         setAudio(newAudio);
       } else {
         audio.play();
       }
       setIsPlaying(!isPlaying);
     } else {
-      const newAudio = new Audio('https://audio.jukehost.co.uk/Zru1RJVZabt5ts0ZN0he5kNSCy8vyTOh');
+      const newAudio = new Audio(musicFile);
       newAudio.play();
       setAudio(newAudio);
       setIsPlaying(true);
@@ -35,8 +36,8 @@ export const App: React.FC = () => {
   
   return (
     <div className='app-container'>
-          <button onClick={musicToggle} className='music-player'>MUSIC</button>
-          <p className='credits-text'>Made with love, by <a href='https://www.isaacjiang.ca/' target="_blank" rel="noopener noreferrer">Isaac Jiang</a></p>
+          <button onClick={musicToggle} className='music-player'>Click Me for a bit of music ;)</button>
+          <p className='credits-text'>Pour Keza</p>
 
       <AnimatePresence  >
     <BrowserRouter>
